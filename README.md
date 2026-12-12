@@ -163,11 +163,26 @@ The main goal of this project is to provide a lightweight and easy-to-use mathem
 It focuses on simplicity, quick results, and organizing different mathematical operations into separate modules.
 
 ---
-### My Social Network
-https://t.me/+vRN15nyqicQ2MTlk
 
 ## 👨‍💻 Author
 
 Developed as a personal Python project to practice programming, object-oriented design, and mathematical problem-solving.
 
 ---
+
+### My Social Network
+https://t.me/+vRN15nyqicQ2MTlk
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
