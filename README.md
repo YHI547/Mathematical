@@ -168,8 +168,3 @@ It focuses on simplicity, quick results, and organizing different mathematical o
 Developed as a personal Python project to practice programming, object-oriented design, and mathematical problem-solving.
 
 ---
-
-## 📄 License
-
-You can add your preferred open-source license here.
-
