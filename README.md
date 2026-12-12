@@ -152,6 +152,7 @@ Project/
 
 - Windows
 - Linux
+- Termux
 
 ---
 
