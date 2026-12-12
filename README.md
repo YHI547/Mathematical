@@ -60,7 +60,7 @@ git clone https://github.com/YHI547/Mathematical.git
 After cloning the repository, enter the project directory:
 
 ```bash
-cd /Mathematical
+cd Mathematical/
 ```
 
 ### Step 3 — Install the Required Dependencies
