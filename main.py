@@ -313,8 +313,8 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"[!] Unexpected error: {e}")
         try:
-            print("[+] Returning to the main in 7 seconds . . .")
-            print("[+] Please wait . . .")
+            print(f"{Fore.RED}[+] Returning to the main in 7 seconds . . .{Style.RESET_ALL}")
+            print(f"{Fore.BLUE}[+] Please wait . . .{Style.RESET_ALL}")
             time.sleep(7)
         except KeyboardInterrupt:
             print(f"\n[!] Closed")
