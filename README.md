@@ -171,6 +171,7 @@ Developed as a personal Python project to practice programming, object-oriented 
 ---
 
 ### My Social Network
+
 https://t.me/+vRN15nyqicQ2MTlk
 
 ---
